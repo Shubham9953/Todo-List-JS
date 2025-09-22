@@ -1,0 +1,140 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #74b9ff, #a29bfe);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 10px;
+}
+
+/* Responsive Container */
+.container {
+  background: #fff;
+  width: 90%;
+  max-width: 450px;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Smooth fade-in animation */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+h1 {
+  text-align: center;
+  color: #2d3436;
+  margin-bottom: 15px;
+  font-size: clamp(20px, 3vw, 28px);
+}
+
+.input-box {
+  display: flex;
+  margin-bottom: 15px;
+}
+
+.input-box input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px 0 0 10px;
+  border: 1px solid #dfe6e9;
+  outline: none;
+  font-size: 1rem;
+}
+
+.input-box button {
+  padding: 10px 15px;
+  border: none;
+  background: #6c5ce7;
+  color: #fff;
+  border-radius: 0 10px 10px 0;
+  cursor: pointer;
+  transition: 0.2s;
+  font-size: 1rem;
+}
+
+.input-box button:hover {
+  background: #5a4ec6;
+}
+
+ul {
+  list-style: none;
+  max-height: 50vh;
+  overflow-y: auto;
+  padding-right: 5px;
+}
+
+li {
+  background: #f1f2f6;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s;
+  font-size: clamp(14px, 2vw, 16px);
+}
+
+li.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.actions button {
+  border: none;
+  cursor: pointer;
+  background: none;
+  font-size: 16px;
+  padding: 2px;
+}
+
+.actions .edit { color: #0984e3; }
+.actions .delete { color: #d63031; }
+.actions .done { color: #00b894; }
+
+/*  Small Mobile Screens */
+@media (max-width: 480px) {
+  .container {
+    padding: 15px;
+    border-radius: 15px;
+  }
+  .input-box input {
+    font-size: 0.9rem;
+  }
+  .input-box button {
+    font-size: 0.9rem;
+    
+  }
+}
+
+/* Large Screens & 4K Monitors */
+@media (min-width: 1200px) {
+  .container {
+    max-width: 600px;
+    padding: 30px;
+  }
+  h1 {
+    font-size: 2rem;
+  }
+  li {
+    font-size: 18px;
+    padding: 15px;
+  }
+}
